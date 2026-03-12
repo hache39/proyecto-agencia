@@ -1,0 +1,101 @@
+// =============================================
+// RESPONSIVE - Proyecto Agencia (Archesky)
+// Breakpoints: tablet 768px / mobile 480px
+// El layout original usa position:absolute,
+// en mobile lo convertimos a flujo normal
+// =============================================
+
+@media (max-width: 768px) {
+
+  body {
+    padding-left: 20px;
+    padding-right: 20px;
+    min-height: auto;
+    position: relative;
+  }
+
+  .heroimg img {
+    display: none;
+  }
+
+  div.navbar {
+    flex-direction: column;
+    gap: 20px;
+    padding-top: 20px;
+
+    figure img {
+      width: 140px;
+    }
+
+    ul {
+      flex-wrap: wrap;
+      gap: 12px;
+      justify-content: center;
+
+      a {
+        padding: 0 8px 8px;
+      }
+    }
+  }
+
+  header {
+    position: static;
+    margin-top: 24px;
+
+    h1 {
+      font-size: 60px;
+      line-height: 65px;
+    }
+
+    h3 {
+      width: 100%;
+      font-size: 18px;
+      height: auto;
+    }
+
+    button {
+      margin-top: 16px;
+    }
+  }
+
+  h1, span {
+    font-size: 60px;
+    line-height: 65px;
+  }
+
+  div.datos {
+    position: static;
+    margin-top: 32px;
+    width: 100%;
+    height: auto;
+    gap: 24px;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+  }
+
+  section.service {
+    position: static;
+    flex-direction: column;
+    margin-top: 32px;
+    padding-bottom: 40px;
+    left: 0;
+    gap: 20px;
+
+    div {
+      width: 100%;
+      height: auto;
+    }
+  }
+}
+
+@media (max-width: 480px) {
+  header h1 {
+    font-size: 44px;
+    line-height: 50px;
+  }
+
+  h1, span {
+    font-size: 44px;
+    line-height: 50px;
+  }
+}
